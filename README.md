@@ -1,6 +1,6 @@
 # ClubJoin – College Club Registration Portal
 
-A responsive, student-friendly college club registration web application built using pure **HTML5**, **CSS3**, and **vanilla JavaScript** — with zero external frameworks or libraries.
+A responsive, student-friendly college club registration web application built using pure **HTML5**, **CSS3**, and **vanilla JavaScript** — with zero external frameworks  or  libraries.
 
 ---
 
